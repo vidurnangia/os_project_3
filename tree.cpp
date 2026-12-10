@@ -60,5 +60,59 @@ struct Node {
         return all_of(children, children + MAX_CHILDREN,
             [](u64 child) { return child == 0; });
     }
+
+    int spot(u64 key) const {
+        return lower_bound(keys, keys + num, key) - keys;
+    }
+
+    void add(u64 key, u64 value, u64 right) {
+        int i = spot(key);
+        for (int j = num; j > i; j--) {
+            keys[j] = keys[j - 1];
+            values[j] = values[j - 1];
+            children[j + 1] = children[j];
+        }
+        keys[i] = key;
+        values[i] = value;
+        children[i + 1] = right;
+        num++;
+
+
+    }
+};
+
+//BTREE CLASS!!!
+class Btree {
+private:
+    fs::path path;
+    fstream file;
+
+public:
+    static void create(const fs::path &path) {
+        FILE *f = fopen(path.c_str(), "wbx");
+        // Adding the x makes fopen fail if the file already exists.
+        if (!f) {
+            throw runtime_error("failed to create " + path.string() + " (does it already exist?)");
+        }
+        char block[BLOCK_SIZE] = {};
+        memcpy(block, MAGIC, 8);
+        put(block, 16, 1);
+        bool pass = fwrite(block, 1, BLOCK_SIZE, f) == BLOCK_SIZE;
+        pass = fclose(f) == 0 && pass;
+        if (!pass) {
+            //throw Error("failed to create " + path);
+        }
+    }
+}
+
+BTree(const string &path, bool write) {
+    if(!fs::is_regular_file(path)) {
+        //make error handling struct
+    }
+    //write the magic number to the file
+        // //open in read only or binary mode based on flag
+        auto mode = ios::in | ios::binary;
+        if (write) mode |= ios::out;
+        file.open(path, mode);
 }
 

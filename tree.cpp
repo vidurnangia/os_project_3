@@ -316,7 +316,44 @@ bool search(u64 key, u64 &value) {
                 stack.push_back({node.children[i], 0});
         }
     }
-    }
-
-
+}
 };       
+
+//quick trim function to remove whitespace from the beginning and end of a string
+//ensures clean input for the BTree functions - processing
+string trim(const string &s) {
+    size_t start = s.find_first_not_of(" \t\n\r");
+    if (start == string::npos) return "";
+    size_t end = s.find_last_not_of(" \t\n\r");
+    return s.substr(start, end - start + 1);
+}
+
+//with input validation
+//converts string to unsigned 64 bit integer
+// need this to ensure that the input is a valid unsigned integee
+u64 to_u64(const string &s) {
+    string phrase = trim(s);
+    Error err(" " + phrase + " is not a valid unsigned integer");
+    if (phrase.empty()) throw err;
+    u64 x = 0;
+    for (char c : phrase) {
+        if (c < '0' || c > '9') throw err;
+        u64 digit = c - '0';
+        if (x > (UINT64_MAX - digit) / 10) throw err;
+        x = x * 10 + digit;
+}
+    return x;
+}
+
+void readCsv(const string &filename, const function<void(u64, u64)> &visit) {
+    ifstream in(filename); 
+    if (!in) throw Error("failed to open " + filename);
+    string line;
+    for (int fig = 1; getline(in, line); fig++) {
+        if (fig == 1 && line.rfind("\xEF\xBB\xBF", 0) == 0) {
+            line.erase(0,3);
+        }
+        if (trim(line).empty()) continue;
+        
+    
+}

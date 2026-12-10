@@ -21,3 +21,9 @@ Im feeling better about this session since I am clear about my next steps. My la
 Mid-session update: As I continue to code, I am realizing that my private inits for the btree are insufficient. I need a write function and a write function that maintains sync between root and the next block. I need a node read and write as well. And later to be able to manipulate i will need a split of node of u64. I will write these in the coming hours of this session.
 
 I have just concluded my 3rd coding session. In this session I was able to implement error handling. Additionally, I debugged some errors I had had where I was putting only variable initiations in the private class definition of the BTree class. I did some reorganization and rewrote the read and write private functions for the nodes and blocks. I am goood to continue a little later. In the next session I plan to finish writing the code and focus my last day on debugging.
+
+Session 4: 12/10/2026 2:18 PM
+
+In this session, which may be quite long, I hope to finish coding the rest of the project. This is a lofty goal but I am sure it will be ok especially since the bulk is done. The hard part will be debugging and putting it all together at the end. I hope this will be a good session!
+
+I have completed the session. Although it doesnt look like much coding, I spent this session working with the textbook. I was honestly confused to continue the readcsv function but I researched the string functions I needed to do. So ya, I have a better understanding and am excited to start the next section tomorrow which I will do the readcsv function and finish the code! Yay!

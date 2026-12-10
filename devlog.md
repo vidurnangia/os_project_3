@@ -13,3 +13,11 @@ Session 2: 12/09/2026 6:17 PM
 Alright in this session I am hoiping to tackle the b-tree and at least an insert or delete function. My plan is to test the struct's usability by implementing one tree function. By implementing one tree function i can test my tree structure. I feel confident in this project, reflecting my growth as a programmer, student, and overall professional. I can't wait to accomplish much in this session!
 
 As I was coding my laptop was unable to keep up with some tests and the codespace has frozen. SInce my last laptop was stolen from me, this rudimentary one does not work as well. Anyway, I was able to get an understanding of the tree. I continuously saw that error handling needs to be written now as a necessary case for creating. I will do that next and uncomment the places that I have left for error handling. I will continue tomorrow hoping the code has saved and the machine is restored. Oh, I also understood needing to keep the opened file limited to read only or binary so that has been written. Will continue tomorrow.
+
+Session 3: 12/10/2026 10:43 AM
+
+Im feeling better about this session since I am clear about my next steps. My last few sessions informed me that I need to make an error handler I can throw and manipulate. That will probably go at the top of my code. I will also finish the b-tree to later be able to continue and use the tree. These are the goals I have set out for session 3. How I am feeling is confident, careful, and determined. 
+
+Mid-session update: As I continue to code, I am realizing that my private inits for the btree are insufficient. I need a write function and a write function that maintains sync between root and the next block. I need a node read and write as well. And later to be able to manipulate i will need a split of node of u64. I will write these in the coming hours of this session.
+
+I have just concluded my 3rd coding session. In this session I was able to implement error handling. Additionally, I debugged some errors I had had where I was putting only variable initiations in the private class definition of the BTree class. I did some reorganization and rewrote the read and write private functions for the nodes and blocks. I am goood to continue a little later. In the next session I plan to finish writing the code and focus my last day on debugging.

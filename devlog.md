@@ -33,3 +33,11 @@ Session 5: 12/11/2026 8:47 PM
 So in the last session I kind of figured out mentally how to do a readcsv function through research and looking through class stuff. In this session I will write the readcsv function and hopefully my 2 runners as well to acheieve the code specs. After this, either in this or the next session depending on how long I sit for, I hope to also debug the existing code and get it to run. Currently my code appears error free but it must all work together, right? Alright going to have a good session.
 
 *committed this as the wrong thing. editing for a recommit
+
+Mid final session: I have just about finished the code. I still have a few more hours left before I have to submit so I will just continue on this session. I will debug and complete the code in this session.
+
+Finished! My goodness debugging took so long. I had several errors I had to fix. I had locals being created that would dissapear after the constructor closed making them unusable. I had the insert allocating twice for every 1st key. The split function I had was backwards and assigned roles in reverse. And I dont think my split was even called in my insert. I was able to fix these, clean up my code, use more industry standardized variable names and logic. Then tested.
+
+Additionally, it is a challenge for me to test code without direct output. But the files were right and I echo tested everything so it should be good.
+
+All done!

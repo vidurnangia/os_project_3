@@ -27,3 +27,7 @@ Session 4: 12/10/2026 2:18 PM
 In this session, which may be quite long, I hope to finish coding the rest of the project. This is a lofty goal but I am sure it will be ok especially since the bulk is done. The hard part will be debugging and putting it all together at the end. I hope this will be a good session!
 
 I have completed the session. Although it doesnt look like much coding, I spent this session working with the textbook. I was honestly confused to continue the readcsv function but I researched the string functions I needed to do. So ya, I have a better understanding and am excited to start the next section tomorrow which I will do the readcsv function and finish the code! Yay!
+
+Session 5: 12/11/2026 8:47 PM
+
+So in the last session I kind of figured out mentally how to do a readcsv function through research and looking through class stuff. In this session I will write the readcsv function and hopefully my 2 runners as well to acheieve the code specs. After this, either in this or the next session depending on how long I sit for, I hope to also debug the existing code and get it to run. Currently my code appears error free but it must all work together, right? Alright going to have a good session.

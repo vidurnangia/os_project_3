@@ -31,3 +31,5 @@ I have completed the session. Although it doesnt look like much coding, I spent 
 Session 5: 12/11/2026 8:47 PM
 
 So in the last session I kind of figured out mentally how to do a readcsv function through research and looking through class stuff. In this session I will write the readcsv function and hopefully my 2 runners as well to acheieve the code specs. After this, either in this or the next session depending on how long I sit for, I hope to also debug the existing code and get it to run. Currently my code appears error free but it must all work together, right? Alright going to have a good session.
+
+*committed this as the wrong thing. editing for a recommit
